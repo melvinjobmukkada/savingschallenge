@@ -1,0 +1,10 @@
+{
+  "name": "Savings Challenge Tracker",
+  "short_name": "Savings Challenge",
+  "description": "A shared-device savings challenge tracker.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4d39f",
+  "theme_color": "#17152c",
+  "icons": [{"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}
